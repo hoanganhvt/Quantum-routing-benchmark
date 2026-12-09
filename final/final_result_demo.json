@@ -1,0 +1,883 @@
+{
+  "source": "final_result.csv",
+  "requested_rounds": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "included_rounds": [
+    {
+      "round": 1,
+      "seed": 2026
+    },
+    {
+      "round": 2,
+      "seed": 1010102026
+    },
+    {
+      "round": 3,
+      "seed": 2020202026
+    }
+  ],
+  "incomplete_or_missing_rounds": [
+    4
+  ],
+  "source_rows_included": 108,
+  "metric_units": {
+    "swap_count": "gates",
+    "circuit_depth": "layers",
+    "routing_time": "ms"
+  },
+  "aggregation": "Sample standard deviations are calculated across successful round means.",
+  "batch_status_counts": {
+    "ok": 72,
+    "skipped": 27,
+    "timeout": 9
+  },
+  "results": [
+    {
+      "grid": "10x10",
+      "qubits": 100,
+      "input_cx": 400,
+      "algorithm": "BasicSwap",
+      "metric": "swap_count",
+      "mean": 2245.7333333333336,
+      "std_across_rounds": 6.962817916141029,
+      "successful_rounds": [
+        1,
+        2,
+        3
+      ],
+      "circuits_measured": 60,
+      "status_counts": {
+        "ok": 3
+      },
+      "selected_params_by_round": {
+        "1": {},
+        "2": {},
+        "3": {}
+      }
+    },
+    {
+      "grid": "10x10",
+      "qubits": 100,
+      "input_cx": 400,
+      "algorithm": "BasicSwap",
+      "metric": "circuit_depth",
+      "mean": 2788.4666666666667,
+      "std_across_rounds": 7.941085148349139,
+      "successful_rounds": [
+        1,
+        2,
+        3
+      ],
+      "circuits_measured": 60,
+      "status_counts": {
+        "ok": 3
+      },
+      "selected_params_by_round": {
+        "1": {},
+        "2": {},
+        "3": {}
+      }
+    },
+    {
+      "grid": "10x10",
+      "qubits": 100,
+      "input_cx": 400,
+      "algorithm": "BasicSwap",
+      "metric": "routing_time",
+      "mean": 60.22544166666667,
+      "std_across_rounds": 0.7495061195602981,
+      "successful_rounds": [
+        1,
+        2,
+        3
+      ],
+      "circuits_measured": 60,
+      "status_counts": {
+        "ok": 3
+      },
+      "selected_params_by_round": {
+        "1": {},
+        "2": {},
+        "3": {}
+      }
+    },
+    {
+      "grid": "10x10",
+      "qubits": 100,
+      "input_cx": 400,
+      "algorithm": "LookaheadSwap",
+      "metric": "swap_count",
+      "mean": 1224.84,
+      "std_across_rounds": null,
+      "successful_rounds": [],
+      "circuits_measured": 0,
+      "status_counts": {
+        "skipped": 3
+      },
+      "selected_params_by_round": {}
+    },
+    {
+      "grid": "10x10",
+      "qubits": 100,
+      "input_cx": 400,
+      "algorithm": "LookaheadSwap",
+      "metric": "circuit_depth",
+      "mean": 891.37,
+      "std_across_rounds": null,
+      "successful_rounds": [],
+      "circuits_measured": 0,
+      "status_counts": {
+        "skipped": 3
+      },
+      "selected_params_by_round": {}
+    },
+    {
+      "grid": "10x10",
+      "qubits": 100,
+      "input_cx": 400,
+      "algorithm": "LookaheadSwap",
+      "metric": "routing_time",
+      "mean": 77629,
+      "std_across_rounds": null,
+      "successful_rounds": [],
+      "circuits_measured": 0,
+      "status_counts": {
+        "skipped": 3
+      },
+      "selected_params_by_round": {}
+    },
+    {
+      "grid": "10x10",
+      "qubits": 100,
+      "input_cx": 400,
+      "algorithm": "SABRE",
+      "metric": "swap_count",
+      "mean": 1488.55,
+      "std_across_rounds": 9.811090663122057,
+      "successful_rounds": [
+        1,
+        2,
+        3
+      ],
+      "circuits_measured": 60,
+      "status_counts": {
+        "ok": 3
+      },
+      "selected_params_by_round": {
+        "1": {
+          "heuristic": "lookahead"
+        },
+        "2": {
+          "heuristic": "lookahead"
+        },
+        "3": {
+          "heuristic": "lookahead"
+        }
+      }
+    },
+    {
+      "grid": "10x10",
+      "qubits": 100,
+      "input_cx": 400,
+      "algorithm": "SABRE",
+      "metric": "circuit_depth",
+      "mean": 935.4166666666666,
+      "std_across_rounds": 14.57586475422068,
+      "successful_rounds": [
+        1,
+        2,
+        3
+      ],
+      "circuits_measured": 60,
+      "status_counts": {
+        "ok": 3
+      },
+      "selected_params_by_round": {
+        "1": {
+          "heuristic": "lookahead"
+        },
+        "2": {
+          "heuristic": "lookahead"
+        },
+        "3": {
+          "heuristic": "lookahead"
+        }
+      }
+    },
+    {
+      "grid": "10x10",
+      "qubits": 100,
+      "input_cx": 400,
+      "algorithm": "SABRE",
+      "metric": "routing_time",
+      "mean": 2.767625,
+      "std_across_rounds": 0.024372601420447428,
+      "successful_rounds": [
+        1,
+        2,
+        3
+      ],
+      "circuits_measured": 60,
+      "status_counts": {
+        "ok": 3
+      },
+      "selected_params_by_round": {
+        "1": {
+          "heuristic": "lookahead"
+        },
+        "2": {
+          "heuristic": "lookahead"
+        },
+        "3": {
+          "heuristic": "lookahead"
+        }
+      }
+    },
+    {
+      "grid": "7x7",
+      "qubits": 49,
+      "input_cx": 196,
+      "algorithm": "BasicSwap",
+      "metric": "swap_count",
+      "mean": 705.45,
+      "std_across_rounds": 1.8020821290940192,
+      "successful_rounds": [
+        1,
+        2,
+        3
+      ],
+      "circuits_measured": 60,
+      "status_counts": {
+        "ok": 3
+      },
+      "selected_params_by_round": {
+        "1": {},
+        "2": {},
+        "3": {}
+      }
+    },
+    {
+      "grid": "7x7",
+      "qubits": 49,
+      "input_cx": 196,
+      "algorithm": "BasicSwap",
+      "metric": "circuit_depth",
+      "mean": 1037.75,
+      "std_across_rounds": 18.67371146826476,
+      "successful_rounds": [
+        1,
+        2,
+        3
+      ],
+      "circuits_measured": 60,
+      "status_counts": {
+        "ok": 3
+      },
+      "selected_params_by_round": {
+        "1": {},
+        "2": {},
+        "3": {}
+      }
+    },
+    {
+      "grid": "7x7",
+      "qubits": 49,
+      "input_cx": 196,
+      "algorithm": "BasicSwap",
+      "metric": "routing_time",
+      "mean": 16.539416666666668,
+      "std_across_rounds": 1.1070373094698902,
+      "successful_rounds": [
+        1,
+        2,
+        3
+      ],
+      "circuits_measured": 60,
+      "status_counts": {
+        "ok": 3
+      },
+      "selected_params_by_round": {
+        "1": {},
+        "2": {},
+        "3": {}
+      }
+    },
+    {
+      "grid": "7x7",
+      "qubits": 49,
+      "input_cx": 196,
+      "algorithm": "LookaheadSwap",
+      "metric": "swap_count",
+      "mean": 377.15,
+      "std_across_rounds": null,
+      "successful_rounds": [],
+      "circuits_measured": 0,
+      "status_counts": {
+        "skipped": 3
+      },
+      "selected_params_by_round": {}
+    },
+    {
+      "grid": "7x7",
+      "qubits": 49,
+      "input_cx": 196,
+      "algorithm": "LookaheadSwap",
+      "metric": "circuit_depth",
+      "mean": 375.4,
+      "std_across_rounds": null,
+      "successful_rounds": [],
+      "circuits_measured": 0,
+      "status_counts": {
+        "skipped": 3
+      },
+      "selected_params_by_round": {}
+    },
+    {
+      "grid": "7x7",
+      "qubits": 49,
+      "input_cx": 196,
+      "algorithm": "LookaheadSwap",
+      "metric": "routing_time",
+      "mean": 17751,
+      "std_across_rounds": null,
+      "successful_rounds": [],
+      "circuits_measured": 0,
+      "status_counts": {
+        "skipped": 3
+      },
+      "selected_params_by_round": {}
+    },
+    {
+      "grid": "7x7",
+      "qubits": 49,
+      "input_cx": 196,
+      "algorithm": "SABRE",
+      "metric": "swap_count",
+      "mean": 458.35,
+      "std_across_rounds": 4.525207177577625,
+      "successful_rounds": [
+        1,
+        2,
+        3
+      ],
+      "circuits_measured": 60,
+      "status_counts": {
+        "ok": 3
+      },
+      "selected_params_by_round": {
+        "1": {
+          "heuristic": "decay"
+        },
+        "2": {
+          "heuristic": "decay"
+        },
+        "3": {
+          "heuristic": "lookahead"
+        }
+      }
+    },
+    {
+      "grid": "7x7",
+      "qubits": 49,
+      "input_cx": 196,
+      "algorithm": "SABRE",
+      "metric": "circuit_depth",
+      "mean": 393.95,
+      "std_across_rounds": 15.313964215708479,
+      "successful_rounds": [
+        1,
+        2,
+        3
+      ],
+      "circuits_measured": 60,
+      "status_counts": {
+        "ok": 3
+      },
+      "selected_params_by_round": {
+        "1": {
+          "heuristic": "decay"
+        },
+        "2": {
+          "heuristic": "decay"
+        },
+        "3": {
+          "heuristic": "lookahead"
+        }
+      }
+    },
+    {
+      "grid": "7x7",
+      "qubits": 49,
+      "input_cx": 196,
+      "algorithm": "SABRE",
+      "metric": "routing_time",
+      "mean": 1.15557,
+      "std_across_rounds": 0.11299037160307061,
+      "successful_rounds": [
+        1,
+        2,
+        3
+      ],
+      "circuits_measured": 60,
+      "status_counts": {
+        "ok": 3
+      },
+      "selected_params_by_round": {
+        "1": {
+          "heuristic": "decay"
+        },
+        "2": {
+          "heuristic": "decay"
+        },
+        "3": {
+          "heuristic": "lookahead"
+        }
+      }
+    },
+    {
+      "grid": "5x5",
+      "qubits": 25,
+      "input_cx": 100,
+      "algorithm": "BasicSwap",
+      "metric": "swap_count",
+      "mean": 228.96666666666667,
+      "std_across_rounds": 1.724335620850346,
+      "successful_rounds": [
+        1,
+        2,
+        3
+      ],
+      "circuits_measured": 60,
+      "status_counts": {
+        "ok": 3
+      },
+      "selected_params_by_round": {
+        "1": {},
+        "2": {},
+        "3": {}
+      }
+    },
+    {
+      "grid": "5x5",
+      "qubits": 25,
+      "input_cx": 100,
+      "algorithm": "BasicSwap",
+      "metric": "circuit_depth",
+      "mean": 410.06666666666666,
+      "std_across_rounds": 5.949439749533845,
+      "successful_rounds": [
+        1,
+        2,
+        3
+      ],
+      "circuits_measured": 60,
+      "status_counts": {
+        "ok": 3
+      },
+      "selected_params_by_round": {
+        "1": {},
+        "2": {},
+        "3": {}
+      }
+    },
+    {
+      "grid": "5x5",
+      "qubits": 25,
+      "input_cx": 100,
+      "algorithm": "BasicSwap",
+      "metric": "routing_time",
+      "mean": 4.756268333333334,
+      "std_across_rounds": 0.03208048835871017,
+      "successful_rounds": [
+        1,
+        2,
+        3
+      ],
+      "circuits_measured": 60,
+      "status_counts": {
+        "ok": 3
+      },
+      "selected_params_by_round": {
+        "1": {},
+        "2": {},
+        "3": {}
+      }
+    },
+    {
+      "grid": "5x5",
+      "qubits": 25,
+      "input_cx": 100,
+      "algorithm": "LookaheadSwap",
+      "metric": "swap_count",
+      "mean": 116.78,
+      "std_across_rounds": null,
+      "successful_rounds": [],
+      "circuits_measured": 0,
+      "status_counts": {
+        "skipped": 3
+      },
+      "selected_params_by_round": {}
+    },
+    {
+      "grid": "5x5",
+      "qubits": 25,
+      "input_cx": 100,
+      "algorithm": "LookaheadSwap",
+      "metric": "circuit_depth",
+      "mean": 184.96,
+      "std_across_rounds": null,
+      "successful_rounds": [],
+      "circuits_measured": 0,
+      "status_counts": {
+        "skipped": 3
+      },
+      "selected_params_by_round": {}
+    },
+    {
+      "grid": "5x5",
+      "qubits": 25,
+      "input_cx": 100,
+      "algorithm": "LookaheadSwap",
+      "metric": "routing_time",
+      "mean": 4313,
+      "std_across_rounds": null,
+      "successful_rounds": [],
+      "circuits_measured": 0,
+      "status_counts": {
+        "skipped": 3
+      },
+      "selected_params_by_round": {}
+    },
+    {
+      "grid": "5x5",
+      "qubits": 25,
+      "input_cx": 100,
+      "algorithm": "SABRE",
+      "metric": "swap_count",
+      "mean": 141.91666666666666,
+      "std_across_rounds": 2.542308662089111,
+      "successful_rounds": [
+        1,
+        2,
+        3
+      ],
+      "circuits_measured": 60,
+      "status_counts": {
+        "ok": 3
+      },
+      "selected_params_by_round": {
+        "1": {
+          "heuristic": "decay"
+        },
+        "2": {
+          "heuristic": "decay"
+        },
+        "3": {
+          "heuristic": "decay"
+        }
+      }
+    },
+    {
+      "grid": "5x5",
+      "qubits": 25,
+      "input_cx": 100,
+      "algorithm": "SABRE",
+      "metric": "circuit_depth",
+      "mean": 194.1,
+      "std_across_rounds": 2.2096379793984475,
+      "successful_rounds": [
+        1,
+        2,
+        3
+      ],
+      "circuits_measured": 60,
+      "status_counts": {
+        "ok": 3
+      },
+      "selected_params_by_round": {
+        "1": {
+          "heuristic": "decay"
+        },
+        "2": {
+          "heuristic": "decay"
+        },
+        "3": {
+          "heuristic": "decay"
+        }
+      }
+    },
+    {
+      "grid": "5x5",
+      "qubits": 25,
+      "input_cx": 100,
+      "algorithm": "SABRE",
+      "metric": "routing_time",
+      "mean": 0.5454033333333334,
+      "std_across_rounds": 0.008628041975635811,
+      "successful_rounds": [
+        1,
+        2,
+        3
+      ],
+      "circuits_measured": 60,
+      "status_counts": {
+        "ok": 3
+      },
+      "selected_params_by_round": {
+        "1": {
+          "heuristic": "decay"
+        },
+        "2": {
+          "heuristic": "decay"
+        },
+        "3": {
+          "heuristic": "decay"
+        }
+      }
+    },
+    {
+      "grid": "3x3",
+      "qubits": 9,
+      "input_cx": 36,
+      "algorithm": "BasicSwap",
+      "metric": "swap_count",
+      "mean": 34.699999999999996,
+      "std_across_rounds": 0.8261355820929146,
+      "successful_rounds": [
+        1,
+        2,
+        3
+      ],
+      "circuits_measured": 60,
+      "status_counts": {
+        "ok": 3
+      },
+      "selected_params_by_round": {
+        "1": {},
+        "2": {},
+        "3": {}
+      }
+    },
+    {
+      "grid": "3x3",
+      "qubits": 9,
+      "input_cx": 36,
+      "algorithm": "BasicSwap",
+      "metric": "circuit_depth",
+      "mean": 100.45,
+      "std_across_rounds": 2.2422087324778692,
+      "successful_rounds": [
+        1,
+        2,
+        3
+      ],
+      "circuits_measured": 60,
+      "status_counts": {
+        "ok": 3
+      },
+      "selected_params_by_round": {
+        "1": {},
+        "2": {},
+        "3": {}
+      }
+    },
+    {
+      "grid": "3x3",
+      "qubits": 9,
+      "input_cx": 36,
+      "algorithm": "BasicSwap",
+      "metric": "routing_time",
+      "mean": 0.8472033333333333,
+      "std_across_rounds": 0.018644197712246426,
+      "successful_rounds": [
+        1,
+        2,
+        3
+      ],
+      "circuits_measured": 60,
+      "status_counts": {
+        "ok": 3
+      },
+      "selected_params_by_round": {
+        "1": {},
+        "2": {},
+        "3": {}
+      }
+    },
+    {
+      "grid": "3x3",
+      "qubits": 9,
+      "input_cx": 36,
+      "algorithm": "LookaheadSwap",
+      "metric": "swap_count",
+      "mean": 17.65,
+      "std_across_rounds": null,
+      "successful_rounds": [],
+      "circuits_measured": 0,
+      "status_counts": {
+        "timeout": 3
+      },
+      "selected_params_by_round": {
+        "1": {
+          "search_depth": 3,
+          "search_width": 2
+        },
+        "2": {
+          "search_depth": 3,
+          "search_width": 3
+        },
+        "3": {
+          "search_depth": 3,
+          "search_width": 2
+        }
+      }
+    },
+    {
+      "grid": "3x3",
+      "qubits": 9,
+      "input_cx": 36,
+      "algorithm": "LookaheadSwap",
+      "metric": "circuit_depth",
+      "mean": 59.7,
+      "std_across_rounds": null,
+      "successful_rounds": [],
+      "circuits_measured": 0,
+      "status_counts": {
+        "timeout": 3
+      },
+      "selected_params_by_round": {
+        "1": {
+          "search_depth": 3,
+          "search_width": 2
+        },
+        "2": {
+          "search_depth": 3,
+          "search_width": 3
+        },
+        "3": {
+          "search_depth": 3,
+          "search_width": 2
+        }
+      }
+    },
+    {
+      "grid": "3x3",
+      "qubits": 9,
+      "input_cx": 36,
+      "algorithm": "LookaheadSwap",
+      "metric": "routing_time",
+      "mean": 466,
+      "std_across_rounds": null,
+      "successful_rounds": [],
+      "circuits_measured": 0,
+      "status_counts": {
+        "timeout": 3
+      },
+      "selected_params_by_round": {
+        "1": {
+          "search_depth": 3,
+          "search_width": 2
+        },
+        "2": {
+          "search_depth": 3,
+          "search_width": 3
+        },
+        "3": {
+          "search_depth": 3,
+          "search_width": 2
+        }
+      }
+    },
+    {
+      "grid": "3x3",
+      "qubits": 9,
+      "input_cx": 36,
+      "algorithm": "SABRE",
+      "metric": "swap_count",
+      "mean": 21.45,
+      "std_across_rounds": 0.7858116822750859,
+      "successful_rounds": [
+        1,
+        2,
+        3
+      ],
+      "circuits_measured": 60,
+      "status_counts": {
+        "ok": 3
+      },
+      "selected_params_by_round": {
+        "1": {
+          "heuristic": "lookahead"
+        },
+        "2": {
+          "heuristic": "decay"
+        },
+        "3": {
+          "heuristic": "lookahead"
+        }
+      }
+    },
+    {
+      "grid": "3x3",
+      "qubits": 9,
+      "input_cx": 36,
+      "algorithm": "SABRE",
+      "metric": "circuit_depth",
+      "mean": 62.65,
+      "std_across_rounds": 0.390512483795331,
+      "successful_rounds": [
+        1,
+        2,
+        3
+      ],
+      "circuits_measured": 60,
+      "status_counts": {
+        "ok": 3
+      },
+      "selected_params_by_round": {
+        "1": {
+          "heuristic": "lookahead"
+        },
+        "2": {
+          "heuristic": "decay"
+        },
+        "3": {
+          "heuristic": "lookahead"
+        }
+      }
+    },
+    {
+      "grid": "3x3",
+      "qubits": 9,
+      "input_cx": 36,
+      "algorithm": "SABRE",
+      "metric": "routing_time",
+      "mean": 0.25402833333333336,
+      "std_across_rounds": 0.027872774500098344,
+      "successful_rounds": [
+        1,
+        2,
+        3
+      ],
+      "circuits_measured": 60,
+      "status_counts": {
+        "ok": 3
+      },
+      "selected_params_by_round": {
+        "1": {
+          "heuristic": "lookahead"
+        },
+        "2": {
+          "heuristic": "decay"
+        },
+        "3": {
+          "heuristic": "lookahead"
+        }
+      }
+    }
+  ]
+}

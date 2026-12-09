@@ -1,0 +1,109 @@
+round,seed,grid,qubits,input_cx,algorithm,params,metric,samples,status,mean,std,error
+1,2026,10x10,100,400,BasicSwap,{},swap_count,20,ok,2237.75,58.65768222671713,
+1,2026,10x10,100,400,BasicSwap,{},circuit_depth,20,ok,2779.3,166.8109866380446,
+1,2026,10x10,100,400,BasicSwap,{},routing_time,20,ok,61.00941,1.5866982059411419,
+1,2026,10x10,100,400,LookaheadSwap,,swap_count,20,skipped,,,No successful tuning candidate
+1,2026,10x10,100,400,LookaheadSwap,,circuit_depth,20,skipped,,,No successful tuning candidate
+1,2026,10x10,100,400,LookaheadSwap,,routing_time,20,skipped,,,No successful tuning candidate
+1,2026,10x10,100,400,SABRE,"{""heuristic"": ""lookahead""}",swap_count,20,ok,1478,41.2004087869347,
+1,2026,10x10,100,400,SABRE,"{""heuristic"": ""lookahead""}",circuit_depth,20,ok,919.1,72.7981347360812,
+1,2026,10x10,100,400,SABRE,"{""heuristic"": ""lookahead""}",routing_time,20,ok,2.795695,0.17321050009195538,
+1,2026,7x7,49,196,BasicSwap,{},swap_count,20,ok,703.6,32.566369479151824,
+1,2026,7x7,49,196,BasicSwap,{},circuit_depth,20,ok,1022.05,72.65308701377788,
+1,2026,7x7,49,196,BasicSwap,{},routing_time,20,ok,17.332765000000002,0.9408931245728288,
+1,2026,7x7,49,196,LookaheadSwap,,swap_count,20,skipped,,,No successful tuning candidate
+1,2026,7x7,49,196,LookaheadSwap,,circuit_depth,20,skipped,,,No successful tuning candidate
+1,2026,7x7,49,196,LookaheadSwap,,routing_time,20,skipped,,,No successful tuning candidate
+1,2026,7x7,49,196,SABRE,"{""heuristic"": ""decay""}",swap_count,20,ok,453.8,17.50969656174003,
+1,2026,7x7,49,196,SABRE,"{""heuristic"": ""decay""}",circuit_depth,20,ok,387.05,33.47343801630748,
+1,2026,7x7,49,196,SABRE,"{""heuristic"": ""decay""}",routing_time,20,ok,1.282055,0.12466242195372437,
+1,2026,5x5,25,100,BasicSwap,{},swap_count,20,ok,227.1,14.952204554935422,
+1,2026,5x5,25,100,BasicSwap,{},circuit_depth,20,ok,411.15,43.16220934787136,
+1,2026,5x5,25,100,BasicSwap,{},routing_time,20,ok,4.743115,0.23723170835149424,
+1,2026,5x5,25,100,LookaheadSwap,,swap_count,20,skipped,,,No successful tuning candidate
+1,2026,5x5,25,100,LookaheadSwap,,circuit_depth,20,skipped,,,No successful tuning candidate
+1,2026,5x5,25,100,LookaheadSwap,,routing_time,20,skipped,,,No successful tuning candidate
+1,2026,5x5,25,100,SABRE,"{""heuristic"": ""decay""}",swap_count,20,ok,139.15,9.376762992127205,
+1,2026,5x5,25,100,SABRE,"{""heuristic"": ""decay""}",circuit_depth,20,ok,191.7,21.418388557990365,
+1,2026,5x5,25,100,SABRE,"{""heuristic"": ""decay""}",routing_time,20,ok,0.53672,0.02894374943885031,
+1,2026,3x3,9,36,BasicSwap,{},swap_count,20,ok,33.9,5.250563879492524,
+1,2026,3x3,9,36,BasicSwap,{},circuit_depth,20,ok,99.95,15.588372859957278,
+1,2026,3x3,9,36,BasicSwap,{},routing_time,20,ok,0.8291,0.08433613822393289,
+1,2026,3x3,9,36,LookaheadSwap,"{""search_depth"": 3, ""search_width"": 2}",swap_count,20,timeout,,,Measurement batch exceeded 60 seconds
+1,2026,3x3,9,36,LookaheadSwap,"{""search_depth"": 3, ""search_width"": 2}",circuit_depth,20,timeout,,,Measurement batch exceeded 60 seconds
+1,2026,3x3,9,36,LookaheadSwap,"{""search_depth"": 3, ""search_width"": 2}",routing_time,20,timeout,,,Measurement batch exceeded 60 seconds
+1,2026,3x3,9,36,SABRE,"{""heuristic"": ""lookahead""}",swap_count,20,ok,20.75,3.290736599672033,
+1,2026,3x3,9,36,SABRE,"{""heuristic"": ""lookahead""}",circuit_depth,20,ok,62.85,8.286164753116454,
+1,2026,3x3,9,36,SABRE,"{""heuristic"": ""lookahead""}",routing_time,20,ok,0.286095,0.05945248854957077,
+2,1010102026,10x10,100,400,BasicSwap,{},swap_count,20,ok,2248.9,84.39499860461925,
+2,1010102026,10x10,100,400,BasicSwap,{},circuit_depth,20,ok,2792.85,241.8614816703757,
+2,1010102026,10x10,100,400,BasicSwap,{},routing_time,20,ok,60.150954999999996,1.3127907784062252,
+2,1010102026,10x10,100,400,LookaheadSwap,,swap_count,20,skipped,,,No successful tuning candidate
+2,1010102026,10x10,100,400,LookaheadSwap,,circuit_depth,20,skipped,,,No successful tuning candidate
+2,1010102026,10x10,100,400,LookaheadSwap,,routing_time,20,skipped,,,No successful tuning candidate
+2,1010102026,10x10,100,400,SABRE,"{""heuristic"": ""lookahead""}",swap_count,20,ok,1497.4,52.6521854397227,
+2,1010102026,10x10,100,400,SABRE,"{""heuristic"": ""lookahead""}",circuit_depth,20,ok,940,79.7806202559309,
+2,1010102026,10x10,100,400,SABRE,"{""heuristic"": ""lookahead""}",routing_time,20,ok,2.755345,0.2543015666797778,
+2,1010102026,7x7,49,196,BasicSwap,{},swap_count,20,ok,705.55,25.50639754629167,
+2,1010102026,7x7,49,196,BasicSwap,{},circuit_depth,20,ok,1032.8,69.24981474419454,
+2,1010102026,7x7,49,196,BasicSwap,{},routing_time,20,ok,17.010775,0.7032486973999572,
+2,1010102026,7x7,49,196,LookaheadSwap,,swap_count,20,skipped,,,No successful tuning candidate
+2,1010102026,7x7,49,196,LookaheadSwap,,circuit_depth,20,skipped,,,No successful tuning candidate
+2,1010102026,7x7,49,196,LookaheadSwap,,routing_time,20,skipped,,,No successful tuning candidate
+2,1010102026,7x7,49,196,SABRE,"{""heuristic"": ""decay""}",swap_count,20,ok,458.4,16.538312775905656,
+2,1010102026,7x7,49,196,SABRE,"{""heuristic"": ""decay""}",circuit_depth,20,ok,383.3,28.86283350426179,
+2,1010102026,7x7,49,196,SABRE,"{""heuristic"": ""decay""}",routing_time,20,ok,1.12004,0.05059929685386212,
+2,1010102026,5x5,25,100,BasicSwap,{},swap_count,20,ok,229.3,14.389689291111774,
+2,1010102026,5x5,25,100,BasicSwap,{},circuit_depth,20,ok,415.4,46.5859703299067,
+2,1010102026,5x5,25,100,BasicSwap,{},routing_time,20,ok,4.792835,0.24775821039027032,
+2,1010102026,5x5,25,100,LookaheadSwap,,swap_count,20,skipped,,,No successful tuning candidate
+2,1010102026,5x5,25,100,LookaheadSwap,,circuit_depth,20,skipped,,,No successful tuning candidate
+2,1010102026,5x5,25,100,LookaheadSwap,,routing_time,20,skipped,,,No successful tuning candidate
+2,1010102026,5x5,25,100,SABRE,"{""heuristic"": ""decay""}",swap_count,20,ok,142.45,8.905793501689608,
+2,1010102026,5x5,25,100,SABRE,"{""heuristic"": ""decay""}",circuit_depth,20,ok,196.05,18.377546368498592,
+2,1010102026,5x5,25,100,SABRE,"{""heuristic"": ""decay""}",routing_time,20,ok,0.553975,0.048369073144335806,
+2,1010102026,3x3,9,36,BasicSwap,{},swap_count,20,ok,35.55,5.808115918808421,
+2,1010102026,3x3,9,36,BasicSwap,{},circuit_depth,20,ok,102.9,13.859824560293152,
+2,1010102026,3x3,9,36,BasicSwap,{},routing_time,20,ok,0.866345,0.08279074112356692,
+2,1010102026,3x3,9,36,LookaheadSwap,"{""search_depth"": 3, ""search_width"": 3}",swap_count,20,timeout,,,Measurement batch exceeded 60 seconds
+2,1010102026,3x3,9,36,LookaheadSwap,"{""search_depth"": 3, ""search_width"": 3}",circuit_depth,20,timeout,,,Measurement batch exceeded 60 seconds
+2,1010102026,3x3,9,36,LookaheadSwap,"{""search_depth"": 3, ""search_width"": 3}",routing_time,20,timeout,,,Measurement batch exceeded 60 seconds
+2,1010102026,3x3,9,36,SABRE,"{""heuristic"": ""decay""}",swap_count,20,ok,22.3,3.495862215760076,
+2,1010102026,3x3,9,36,SABRE,"{""heuristic"": ""decay""}",circuit_depth,20,ok,62.2,11.081516141756055,
+2,1010102026,3x3,9,36,SABRE,"{""heuristic"": ""decay""}",routing_time,20,ok,0.23561,0.01598940109473839,
+3,2020202026,10x10,100,400,BasicSwap,{},swap_count,20,ok,2250.55,78.94133397990127,
+3,2020202026,10x10,100,400,BasicSwap,{},circuit_depth,20,ok,2793.25,186.1040668126587,
+3,2020202026,10x10,100,400,BasicSwap,{},routing_time,20,ok,59.51596,1.1085315547107686,
+3,2020202026,10x10,100,400,LookaheadSwap,,swap_count,20,skipped,,,No successful tuning candidate
+3,2020202026,10x10,100,400,LookaheadSwap,,circuit_depth,20,skipped,,,No successful tuning candidate
+3,2020202026,10x10,100,400,LookaheadSwap,,routing_time,20,skipped,,,No successful tuning candidate
+3,2020202026,10x10,100,400,SABRE,"{""heuristic"": ""lookahead""}",swap_count,20,ok,1490.25,51.608725292490895,
+3,2020202026,10x10,100,400,SABRE,"{""heuristic"": ""lookahead""}",circuit_depth,20,ok,947.15,82.43611561624394,
+3,2020202026,10x10,100,400,SABRE,"{""heuristic"": ""lookahead""}",routing_time,20,ok,2.751835,0.14803172944018667,
+3,2020202026,7x7,49,196,BasicSwap,{},swap_count,20,ok,707.2,36.17006613500349,
+3,2020202026,7x7,49,196,BasicSwap,{},circuit_depth,20,ok,1058.4,90.1953435605187,
+3,2020202026,7x7,49,196,BasicSwap,{},routing_time,20,ok,15.27471,0.40043480565373857,
+3,2020202026,7x7,49,196,LookaheadSwap,,swap_count,20,skipped,,,No successful tuning candidate
+3,2020202026,7x7,49,196,LookaheadSwap,,circuit_depth,20,skipped,,,No successful tuning candidate
+3,2020202026,7x7,49,196,LookaheadSwap,,routing_time,20,skipped,,,No successful tuning candidate
+3,2020202026,7x7,49,196,SABRE,"{""heuristic"": ""lookahead""}",swap_count,20,ok,462.85,22.985750734794486,
+3,2020202026,7x7,49,196,SABRE,"{""heuristic"": ""lookahead""}",circuit_depth,20,ok,411.5,33.54258879630335,
+3,2020202026,7x7,49,196,SABRE,"{""heuristic"": ""lookahead""}",routing_time,20,ok,1.064615,0.03136404705022012,
+3,2020202026,5x5,25,100,BasicSwap,{},swap_count,20,ok,230.5,15.558040737154128,
+3,2020202026,5x5,25,100,BasicSwap,{},circuit_depth,20,ok,403.65,36.42768611632468,
+3,2020202026,5x5,25,100,BasicSwap,{},routing_time,20,ok,4.732855,0.22809599196967836,
+3,2020202026,5x5,25,100,LookaheadSwap,,swap_count,20,skipped,,,No successful tuning candidate
+3,2020202026,5x5,25,100,LookaheadSwap,,circuit_depth,20,skipped,,,No successful tuning candidate
+3,2020202026,5x5,25,100,LookaheadSwap,,routing_time,20,skipped,,,No successful tuning candidate
+3,2020202026,5x5,25,100,SABRE,"{""heuristic"": ""decay""}",swap_count,20,ok,144.15,9.41038060643111,
+3,2020202026,5x5,25,100,SABRE,"{""heuristic"": ""decay""}",circuit_depth,20,ok,194.55,16.835035522761203,
+3,2020202026,5x5,25,100,SABRE,"{""heuristic"": ""decay""}",routing_time,20,ok,0.545515,0.04072914739309456,
+3,2020202026,3x3,9,36,BasicSwap,{},swap_count,20,ok,34.65,4.847951276461776,
+3,2020202026,3x3,9,36,BasicSwap,{},circuit_depth,20,ok,98.5,15.446001015422116,
+3,2020202026,3x3,9,36,BasicSwap,{},routing_time,20,ok,0.8461650000000001,0.09763945640655942,
+3,2020202026,3x3,9,36,LookaheadSwap,"{""search_depth"": 3, ""search_width"": 2}",swap_count,20,timeout,,,Measurement batch exceeded 60 seconds
+3,2020202026,3x3,9,36,LookaheadSwap,"{""search_depth"": 3, ""search_width"": 2}",circuit_depth,20,timeout,,,Measurement batch exceeded 60 seconds
+3,2020202026,3x3,9,36,LookaheadSwap,"{""search_depth"": 3, ""search_width"": 2}",routing_time,20,timeout,,,Measurement batch exceeded 60 seconds
+3,2020202026,3x3,9,36,SABRE,"{""heuristic"": ""lookahead""}",swap_count,20,ok,21.3,2.921787484616764,
+3,2020202026,3x3,9,36,SABRE,"{""heuristic"": ""lookahead""}",circuit_depth,20,ok,62.9,8.558775121414708,
+3,2020202026,3x3,9,36,SABRE,"{""heuristic"": ""lookahead""}",routing_time,20,ok,0.24038,0.03761417146152288,
